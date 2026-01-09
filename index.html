@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sito di /painfull</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-image: url("https://cdn.discordapp.com/attachments/1455002216812515584/1459006456144597052/bc1848ff3e4571aaee89e1a98d2f15b7.gif?ex=6961b526&is=696063a6&hm=ed82404d5c184985c01dbc9af162ea915d34c9958d81173331eb73751c83e4f8&");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: #ffffff;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin-top: 20px;
+    }
+
+    a {
+      color: #ffffff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .image {
+      width: 100%;
+      max-width: 300px;
+      margin: 15px auto;
+      border-radius: 15px;
+      display: block;
+    }
+
+    .team {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .member {
+      width: 100%;
+      max-width: 320px;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 22px;
+      backdrop-filter: blur(8px);
+    }
+
+    .ceo-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #7289da;
+    }
+
+    .profile-btn {
+      margin-top: 12px;
+      padding: 10px 22px;
+      background-color: #7289da;
+      border-radius: 20px;
+      display: inline-block;
+      font-size: 14px;
+    }
+
+    .friend-badge {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 4px 12px;
+      font-size: 12px;
+      background-color: #3ba55d;
+      border-radius: 12px;
+    }
+
+    .friend-title {
+      margin-top: 50px;
+      font-size: 22px;
+      letter-spacing: 2px;
+    }
+
+    /* 🎵 BOTTONE AUDIO */
+    #audio-toggle {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      padding: 10px 18px;
+      background: #ffffff;
+      color: #000000;
+      border: none;
+      border-radius: 20px;
+      font-weight: bold;
+      cursor: pointer;
+      z-index: 999;
+    }
+
+    #audio-toggle.active {
+      background: #000000;
+      color: #ffffff;
+    }
+
+    /* 💻 PC */
+    @media (min-width: 900px) {
+      body {
+        padding: 50px;
+      }
+
+      .team {
+        flex-direction: row;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- AUDIO (USA IL TUO FILE 0109.mp3) -->
+  <audio id="background-audio" loop>
+    <source src="0109.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- BOTTONE AUDIO -->
+  <button id="audio-toggle">PLAY MUSIC</button>
+
+  <h1>Benvenuto/a sul sito ufficiale di /painfull</h1>
+
+  <p>
+    Entra sul nostro server Discord:
+    <a href="https://discord.com/invite/cb9PjHaxtp" target="_blank">Clicca qui!</a>
+  </p>
+
+  <!-- IMMAGINI -->
+  <img class="image" src="https://cdn.discordapp.com/attachments/1455002216812515584/1459098655050170554/giphy_3.gif?ex=69620b04&is=6960b984&hm=7a6a53f9e76629c7b2db047a8dce82402d07a50781df6d638c27e47db0f176df& 1">
+  <img class="image" src="https://cdn.discordapp.com/attachments/1455002216812515584/1459098708506443941/giphy_4.gif?ex=69620b10&is=6960b990&hm=29566ff628e6a2806ec59e7c525137d14c57cb0b5903b6706596262520a78ea7& 2">
+
+  <!-- CEO / CO-CEO -->
+  <div class="team">
+
+    <div class="member">
+      <img class="ceo-img" src="https://cdn.discordapp.com/attachments/1455002216812515584/1459003030539075605/8f8d6e1558e035e6b5cb49925fd13dbb.jpg?ex=6961b1f5&is=69606075&hm=33bf0e700cd2bd54fd3df9de7ba6dad3a2bc15c6141e2e2308e82df984f55c36&">
+      <p>Swarz</p>
+      <span class="friend-badge">CEO</span><br>
+      <a class="profile-btn" href="https://discord.com/users/1410736553814392864" target="_blank">
+        Profilo
+      </a>
+    </div>
+
+    <div class="member">
+      <img class="ceo-img" src="https://cdn.discordapp.com/attachments/1455002216812515584/1459003084519899146/b00084d3405d4ecb389330a73329de91.jpg?ex=6961b202&is=69606082&hm=32432b9faaada3dffa9c51e66765a52d4b5a22b8fa06a843f0b20ce902ec0f9a&">
+      <p>Astenersi</p>
+      <span class="friend-badge">Co-CEO</span><br>
+      <a class="profile-btn" href="https://discord.com/users/1374850756242571395" target="_blank">
+        Profilo
+      </a>
+    </div>
+
+  </div>
+
+  <!-- FRIEND -->
+  <h2 class="friend-title">FRIEND</h2>
+
+  <div class="team">
+    <div class="member">
+      <img class="ceo-img" src=https://cdn.discordapp.com/attachments/1455002216812515584/1459100850864521216/74cefd1c7f421096d8242c3fbd6275d6.jpg?ex=69620d0f&is=6960bb8f&hm=35a32e7dfa1135a9fcb830fbadfdae9039487255679c16d70bce0197fda75a88&"">
+      <p>SideX</p>
+      <span class="friend-badge">Friend</span>
+    </div>
+  </div>
+
+  <!-- SCRIPT AUDIO -->
+  <script>
+    const audio = document.getElementById("background-audio");
+    const button = document.getElementById("audio-toggle");
+
+    button.addEventListener("click", () => {
+      if (audio.paused) {
+        audio.play();
+        button.textContent = "STOP MUSIC";
+        button.classList.add("active");
+      } else {
+        audio.pause();
+        button.textContent = "PLAY MUSIC";
+        button.classList.remove("active");
+      }
+    });
+  </script>
+
+</body>
+</html>
